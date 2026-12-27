@@ -1,1 +1,3 @@
-# NewGuyRole: memberJoined: 2026-12-27
+# NewGuy
+Role: member
+Joined: 2026-12-27
